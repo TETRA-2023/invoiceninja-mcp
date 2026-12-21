@@ -46,7 +46,7 @@
     "@types/node": "^24.19.5",
     "conventional-changelog-conventionalcommits": "^9.3.1",
     "semantic-release": "^25.0.9",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.1.2"
   },
   "overrides": {
